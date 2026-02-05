@@ -1,0 +1,13 @@
+{
+  "name": "@whiskeysockets/baileys",
+  "version": "7.6.0-anaya",
+  "description": "Custom Baileys fork by AnayaDev",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "engines": {
+    "node": ">=20 <=24"
+  }
+}
